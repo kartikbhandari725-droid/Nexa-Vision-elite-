@@ -1,0 +1,97 @@
+/**
+ * 💎 VIP Section Styles
+ * Premium responsive grid layout
+ */
+
+.vip-section {
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  padding: 40px 20px;
+}
+
+.vip-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.vip-header h1 {
+  font-size: 48px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 12px;
+  text-shadow: 0 0 20px rgba(57, 255, 20, 0.3);
+}
+
+.vip-header p {
+  font-size: 18px;
+  color: #999;
+  margin: 0;
+}
+
+.vip-tiers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 1400px;
+  margin: 0 auto 40px;
+}
+
+.vip-footer {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+.vip-footer p {
+  margin: 0;
+}
+
+/* Special styling for founder tier in grid */
+.vip-tiers-grid > div:last-child {
+  grid-column: 1 / -1;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .vip-section {
+    padding: 20px 16px;
+  }
+
+  .vip-header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+  }
+
+  .vip-header p {
+    font-size: 16px;
+  }
+
+  .vip-tiers-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+  }
+
+  .vip-tiers-grid > div:last-child {
+    grid-column: auto;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .vip-section {
+    padding: 16px 12px;
+  }
+
+  .vip-header h1 {
+    font-size: 24px;
+  }
+
+  .vip-header p {
+    font-size: 14px;
+  }
+}
